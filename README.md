@@ -38,7 +38,7 @@ Per the architecture spec, sensitive configuration is **not** stored
 inside this project. Copy `.env.example` to:
 
 ```
-/Users/pratiksha/nwee/helloo_there/.env
+..... your env location .....
 ```
 
 (two directories above this project root) and fill in real values.
