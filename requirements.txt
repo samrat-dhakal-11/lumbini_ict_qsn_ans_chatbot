@@ -1,0 +1,12 @@
+beautifulsoup4>=4.12
+selenium>=4.20
+streamlit>=1.35
+python-dotenv>=1.0
+bcrypt>=4.1
+requests>=2.31
+groq>=0.11
+tavily-python>=0.5
+llama-parse>=0.6
+nest_asyncio>=1.6
+# Note: sqlite3 is part of the Python standard library and is not
+# installed via pip. It is included in every standard CPython build.
